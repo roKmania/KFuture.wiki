@@ -19,3 +19,7 @@ Ludovic Henrio and Muhammad Uzair Khan. Asynchronous Components with Futures: Se
 Electronic Notes in Theoretical Computer Science 264 (2010) 35–53
 1571-0661 © 2010 Elsevier B.V.
 [pdf](http://ac.els-cdn.com/S1571066110000630/1-s2.0-S1571066110000630-main.pdf?_tid=7654cfb4-5920-11e5-b685-00000aab0f27&acdnat=1442043346_4fd8463a69228663718ad866d6ff64a7)
+
+Jonathan Aldrich. The Success, Failure, and Future of Distributed Objects.
+FOOF position statement.
+[pdf](http://homepages.ecs.vuw.ac.nz/~servetto/Fool2014/successFailureAndFuture)
