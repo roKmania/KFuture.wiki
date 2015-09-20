@@ -23,3 +23,5 @@ Electronic Notes in Theoretical Computer Science 264 (2010) 35–53
 Jonathan Aldrich. The Success, Failure, and Future of Distributed Objects.
 FOOF position statement.
 [pdf](http://homepages.ecs.vuw.ac.nz/~servetto/Fool2014/successFailureAndFuture)
+
+[JVM concurrency: Java and Scala concurrency basics](http://www.ibm.com/developerworks/library/j-jvmc1/index.html) The example of chunked distance calculation in Java with multiple threads.
