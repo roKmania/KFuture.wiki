@@ -24,4 +24,6 @@ Jonathan Aldrich. The Success, Failure, and Future of Distributed Objects.
 FOOF position statement.
 [pdf](http://homepages.ecs.vuw.ac.nz/~servetto/Fool2014/successFailureAndFuture)
 
+Denis Caromel, Ludovic Henrio, Bernard Paul Serpette. Asynchronous sequential processes. [pdf](http://www.sciencedirect.com/science/article/pii/S0890540108001582)
+
 [JVM concurrency: Java and Scala concurrency basics](http://www.ibm.com/developerworks/library/j-jvmc1/index.html) The example of chunked distance calculation in Java with multiple threads.
